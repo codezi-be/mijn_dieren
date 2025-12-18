@@ -5,3 +5,4 @@ kat => spooky
 hamster => willow & moon
 kat => smokey
 denkbeeldige hond
+denkbeeldige papegaai
